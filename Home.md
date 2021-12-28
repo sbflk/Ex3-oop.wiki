@@ -6,7 +6,9 @@ We will compare the time of each function.
 our operating system:
 
 processor: 11th Gen Intel(R) Core(TM) i5-1135G7 @ 2.40GHz   2.42 GHz.
+
 system type: 64-bit operating system, x64-based processor
+
 RAM: 16.0 GB (15.8 GB usable)
 
 
